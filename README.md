@@ -1,4 +1,4 @@
-# marantec-msbus-esp32
+# Marantec-msbus-esp32
 
 ESP32 firmware that connects to the **MS-bus** of a Marantec garage door opener and stands in for the **maveo connect stick**. It reads the door state and position and opens, closes and stops the door. It has its own web page and appears in **Home Assistant** as a garage-door cover via MQTT discovery.
 
